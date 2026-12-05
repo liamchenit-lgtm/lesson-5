@@ -1,12 +1,6 @@
 # Compiled Object files
 *.o
 *.obj
-*.exe
-*.dSYM/
-build/
-
-# OS metadata
-.DS_Store
 
 # Executables
 *.bin
